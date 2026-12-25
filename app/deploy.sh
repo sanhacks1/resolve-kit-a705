@@ -1,3 +1,3 @@
 #!/bin/bash
 set -e
-echo "deployed"
+echo "deployed 532f31"
